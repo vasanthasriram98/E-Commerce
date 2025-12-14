@@ -1,0 +1,1 @@
+Material UI - If we search Material UI on browser, we will get one command we need to install using that command. This library is used by react for some icons(images).

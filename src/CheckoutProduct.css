@@ -1,0 +1,32 @@
+.checkout_product{
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.checkout__productInfo{
+    padding-left: 20px;
+}
+
+.checkout__productInfo > button{
+    background: #ff9f00;
+    border: 1px solid;
+    margin-top: 10px;
+    color: #111;
+    border-color: #a88734 #9c7e31 #846a29;
+}
+
+.product__image{
+    object-fit: contain;
+    width: 180px;
+    height: 180px;
+}
+
+.product_rating{
+    display: flex;
+}
+
+.product_title{
+    font-size: 17px;
+    font-weight: 800;
+}

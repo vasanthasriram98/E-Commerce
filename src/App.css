@@ -1,0 +1,11 @@
+.progressBar{
+  position: relative;
+  overflow: hidden;
+  width: 350px;
+  height: 35px;
+  border-radius: 5px;
+  background-color: white;
+  margin-left: 590px;
+  margin-top: 50px;
+  display: block;
+}

@@ -1,0 +1,57 @@
+mutation CreateShoppingList($name: String!, $description: String) @auth(level: USER) {
+  shoppingList_insert(data: {
+    name: $name,
+    description: $description,
+    createdAt_expr: "request.time",
+    creatorId_expr: "auth.uid"
+  })
+}
+
+query GetShoppingList($id: UUID!) @auth(level: USER) {
+  shoppingList(id: $id) {
+    id
+    name
+    description
+    createdAt
+    creator {
+      id
+      displayName
+    }
+    listItems_on_shoppingList {
+      id
+      itemName
+      quantity
+      purchased
+    }
+  }
+}
+
+mutation UpdateListItem($id: UUID!, $purchased: Boolean) @auth(level: USER) {
+  listItem_update(
+    id: $id,
+    data: {
+      purchased: $purchased
+    }
+  )
+}
+
+query ListSharedShoppingLists @auth(level: USER) {
+  sharedLists(where: {recipientId_expr: "auth.uid"}) {
+    shoppingList {
+      id
+      name
+      description
+      createdAt
+      creator {
+        id
+        displayName
+      }
+    }
+    permissions
+    shareDate
+    sharer {
+      id
+      displayName
+    }
+  }
+}

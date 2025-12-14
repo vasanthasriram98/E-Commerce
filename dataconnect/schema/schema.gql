@@ -1,0 +1,30 @@
+type User @table {
+  displayName: String!
+  createdAt: Timestamp!
+  email: String
+  photoUrl: String
+}
+
+type ShoppingList @table {
+  name: String!
+  createdAt: Timestamp!
+  description: String
+  archived: Boolean
+  creator: User
+}
+
+type ListItem @table {
+  itemName: String!
+  quantity: Int!
+  notes: String
+  purchased: Boolean
+  shoppingList: ShoppingList
+}
+
+type SharedList @table(key: ["shoppingList", "recipient"]) {
+  shareDate: Timestamp!
+  permissions: String
+  shoppingList: ShoppingList!
+  sharer: User
+  recipient: User!
+}

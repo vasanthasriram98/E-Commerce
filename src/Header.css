@@ -1,0 +1,88 @@
+.header {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    background-color: #131921;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header_logo{
+    display: flex; /* to arrange items horizontally. if we want to arrange items vertically we should use flex-direction: columns*/
+    align-items: center;
+    color: #ff9f00;
+    margin-right: 25px;
+}
+
+.header__logoImage{
+    margin-right: 10px;
+}
+
+.header__logoTitle {
+    text-decoration: none;
+    border: 0;
+    color: white;
+}
+
+.header_search {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    border-radius: 24px;
+    margin: 0, 10px;
+}
+
+.header__searchInput {
+    height: 12px;
+    padding: 10px;
+    border: none;
+    width: 100%;
+}
+
+.header__logoSearch {
+    padding: 5px;
+    height: 22px !important;
+    background-color: #ff9f00;
+}
+
+.header_nav {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav_item {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: white;
+}
+
+.navItemLineOne {
+    font-size: 10px;
+}
+
+.navItemLineTwo {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.nav_itemBasket {
+    display: flex;
+    margin-left: 10px;
+    margin-right: 10px;
+    color: white;
+}
+
+.itemBasket {
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-left: 10px;
+}
+
+.nav__basketCount {
+    margin-right: 10px;
+    margin-left: 10px;
+}
